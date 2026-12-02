@@ -1,0 +1,22 @@
+﻿VCD info: dumpfile wave.vcd opened for output.
+================================================================
+ 40 MHz Line-Scan Sync & 63-Ch Ejector Protocol Testbench
+================================================================
+[TEST 1] Verifying Slave stays idle prior to valid Master sync...
+[INFO] Frame 0 (CMD_SYNC) latency: 389 clocks (9725 ns)
+[PASS] TEST 1: Slave idle before sync; Frame 0 locked & ACKed in 389 clks.
+[TEST 2] Verifying 56 us line_start alignment & Front|Rear OR firing...
+[INFO] Line 1 sync: Master=2247, Slave=2247, Skew=0 clks (0 ns)
+[PASS] TEST 2: Line alignment skew=0 clks; Bit 0 & Bit 62 fired simultaneously.
+[INFO] Waiting for 1.2 ms (48,000 clks) valve hold expiry...
+[INFO] Valves expired cleanly after 48000 clks.
+[TEST 3] Verifying all 63 bits transition on single clk_40m edge...
+[PASS] TEST 3: All 63 bits (0..62) latched simultaneously with 0 skew.
+[TEST 4] Injecting bit error to verify CRC-8 rejection...
+[PASS] TEST 4: Corrupted CRC-8 packet rejected cleanly (crc_err_cnt=1).
+[TEST 5] Verifying back-to-back 56 us re-triggering & glitch-free hold...
+[PASS] TEST 5: Back-to-back 56 us triggers extended hold with 0 glitches.
+================================================================
+ ALL TESTS PASSED! rx_ok_cnt=69 crc_err_cnt=1 ack_rx_cnt=69
+================================================================
+sync_system_tb.v:486: $finish called at 3898138500 (1ps)
