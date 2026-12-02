@@ -33,13 +33,14 @@ This repository contains the complete hardware schematic, system design report, 
 
 ## Simulation & Waveform Verification
 ### 1. 56 µs Line Cycle & `LINE_SYNC` Pulse Timing
-![56 us Line Cycle Overview](04_CynLr_Verilog_Simulation/01_56us_line_cycle_overview.png)
+![56 us Line Cycle Overview](01_56us_line_cycle_overview.png)
 
 ### 2. Zero-Skew 63-Channel Ejector Latch (`25 ns` Resolution)
-![Zero-Skew 63-Channel Latch](04_CynLr_Verilog_Simulation/02_zero_skew_63ch_ejector_latch.png)
+![Zero-Skew 63-Channel Latch](02_zero_skew_63ch_ejector_latch.png)
 
 ### 3. Full 3.89 ms Simulation (CRC-8 Error Rejection & 1.1 ms Valve Hold)
-![Full Simulation Waveform](04_CynLr_Verilog_Simulation/03_full_simulation_all_tests_waveform.png)
+![Full Simulation Waveform](03_full_simulation_all_tests_waveform.png)
+
 
 ### Running the Simulation Locally (Icarus Verilog)
 ```bash
